@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="accueil.css">
+    <title>Storyscape</title>
+</head>
+<body>
+    <!--navigation barre-->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-text">Storyscape</span>
+        </div>
+        <ul>
+            <li><a href="accueil.html">Home</a></li>        
+            <li><a href="sell.html">Sell</a></li>
+            <li><a href="about-us.html">About us</a></li>
+            <li><a href="contact us.html">Contact us</a></li>
+            <li><a href="connect.html">Connect</a></li>
+        </ul>
+    </nav>
+    <section class="products"></section>
+		<br><br><br><br>
+		<div class="all-products">
+			<div class="product">
+				<img src="tr.jpeg">
+				<div class="product-info">
+					<h4 class="product-title">Treasure Island</h4>
+					<p class="product-price">$15</p>
+					<a class="product-btn" href="#" 
+					onclick="addToCart('Treasure Island', 15, 'tr.jpeg'); return false;">Buy Now</a>
+				</div>
+			</div>
+			<div class="product">
+				<img src="jl.jpeg">
+				<div class="product-info">
+					<h4 class="product-title">The Call of the Wild</h4>
+					<p class="product-price">$12</p>
+					<a class="product-btn" href="#" onclick="addToCart('The Call of the Wild', 12, 'jl.jpeg'); return false;">Buy Now</a>
+				</div>
+			</div>
+			<div class="product">
+				<img src="AD.jpeg">
+				<div class="product-info">
+					<h4 class="product-title">Around the World in Eighty Days</h4>
+					<p class="product-price">$14</p>
+					<a class="product-btn" href="#" onclick="addToCart('Around the World in Eighty Days', 14, 'AD.jpeg'); return false;">Buy Now</a>
+				</div>
+			</div>
+			<div class="product">
+				<img src="ts.jpeg">
+				<div class="product-info">
+					<h4 class="product-title">The Adventures of Tom Sawyer</h4>
+					<p class="product-price">$10</p>
+					<a class="product-btn" href="#" onclick="addToCart('The Adventures of Tom Sawyer', 10, 'ts.jpeg'); return false;">Buy Now</a>
+				</div>
+			</div>
+			<div class="product">
+				<img src="Rc.jpeg">
+				<div class="product-info">
+					<h4 class="product-title">Robinson Crusoe</h4>
+					<p class="product-price">$12</p>
+					<a class="product-btn" href="#" onclick="addToCart('Robinson Crusoe', 12, 'Rc.jpeg'); return false;">Buy Now</a>
+				</div>
+			</div>
+			<div class="product">
+				<img src="tk.jpeg">
+				<div class="product-info">
+					<h4 class="product-title">The Three Musketeers</h4>
+					<p class="product-price">$15</p>
+					<a class="product-btn" href="#" onclick="addToCart('The Three Musketeers', 15, 'tk.jpeg'); return false;">Buy Now</a>
+				</div>
+			</div>
+			<div class="product">
+				<img src="kd.jpeg">
+				<div class="product-info">
+					<h4 class="product-title">Kidnapped</h4>
+					<p class="product-price">$12</p>
+					<a class="product-btn" href="#" onclick="addToCart('Kidnapped', 12, 'kd.jpeg'); return false;">Buy Now</a>
+				</div>
+			</div>
+			<div class="product">
+				<img src="th.jpeg">
+				<div class="product-info">
+					<h4 class="product-title">The Count of Monte Cristo</h4>
+					<p class="product-price">$18</p>
+					<a class="product-btn" href="#" onclick="addToCart('The Count of Monte Cristo', 18, 'th.jpeg'); return false;">Buy Now</a>
+				</div>
+			</div>
+			<div class="product">
+				<img src="tm.jpeg">
+				<div class="product-info">
+					<h4 class="product-title">The Last of the Mohicans</h4>
+					<p class="product-price">$14</p>
+					<a class="product-btn" href="#" onclick="addToCart('The Last of the Mohicans', 14, 'tm.jpeg'); return false;">Buy Now</a>
+				</div>
+			</div>
+			<div class="product">
+				<img src="km.jpeg">
+				<div class="product-info">
+					<h4 class="product-title">The Iliad by Homer</h4>
+					<p class="product-price">$15</p>
+					<a class="product-btn" href="#" onclick="addToCart('The Iliad by Homer', 15, 'km.jpeg'); return false;">Buy Now</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+    <button class="toggle-cart" onclick="toggleCart()">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="cart-count">0</span>
+    </button>
+
+    <div class="cart-sidebar" id="cartBar">
+        <h3>Shopping Cart</h3>
+        <div id="cart-items">
+            <!-- Les articles du panier seront ajoutés ici dynamiquement -->
+        </div>
+        <div class="cart-total">
+            <h4>Total: $<span id="cart-total">0</span></h4>
+        </div>
+    </div>
+
+    <!-- Ajouter Font Awesome pour l'icône du panier -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <script src="accueil.js"></script>
+
+</body>
+</html>
